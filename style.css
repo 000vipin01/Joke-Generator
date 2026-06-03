@@ -1,0 +1,33 @@
+body{
+           background-color: lightcyan;
+           font-family: 'Times New Roman', Times, serif;
+          
+           
+            display: flex;
+            justify-content: center; /* Centers horizontally */
+            align-items: center;    /* Centers vertically */
+        }
+        #outer{
+            min-height: 200px;;
+            text-align : center;
+            padding: 15px; 
+            background-color: cornflowerblue;
+            border-radius: 15px;
+        }
+        #joke,#punchline{
+            margin-top: 10px;;
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 20px;
+            color: chartreuse;
+        }
+        #joke{
+             color: rgb(231, 216, 4);
+        }
+        #btn{
+            margin-top: 10px;
+            padding: 5px;
+            border-radius: 6px;
+            color: lightseagreen;
+            font-weight: bolder;
+        }
